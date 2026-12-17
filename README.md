@@ -137,6 +137,5 @@ python checks.py --out docs/console_output.txt
   и `VACUUM`), плюс `base_before_delete.db` как копия «до удаления».
 * Доказательства выполнения — `docs/console_output.txt` и `docs/menu_demo.txt`
   (полные прогоны пунктов ДЗ с числами), а также `sql/*.sql` для проверки в DBeaver.
-* Если преподаватель просит отчёт со скриншотами — список кадров в `screenshots/README.md`.
 * Лимит файла в личном кабинете — 100 МБ; здесь весь репозиторий меньше 200 КБ.
 
