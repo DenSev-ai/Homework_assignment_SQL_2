@@ -1,4 +1,4 @@
-"""Скрипт импорта CSV с топ-250 фильмов IMDb в базу SQLite.
+"""Мой скрипт импорта CSV с топ-250 фильмов IMDb в базу SQLite.
 
 Читает файл ``data/imdb_top_250.csv`` и наполняет таблицу ``imdb_movies``
 через модуль :mod:`database` (класс ``DatabaseManager``), то есть без

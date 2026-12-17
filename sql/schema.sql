@@ -1,5 +1,5 @@
 -- ============================================================
--- Схема базы фильмов (SQLite). Используется скриптом import_csv.py.
+-- Схему базы фильмов (SQLite) я держу в этом файле: его использует мой import_csv.py.
 -- ============================================================
 
 CREATE TABLE IF NOT EXISTS imdb_movies (
@@ -19,5 +19,5 @@ CREATE TABLE IF NOT EXISTS imdb_movies (
 CREATE INDEX IF NOT EXISTS idx_imdb_movies_year   ON imdb_movies(year);
 CREATE INDEX IF NOT EXISTS idx_imdb_movies_rating ON imdb_movies(rating);
 
--- Проверка содержимого после импорта.
+-- Так я проверял содержимое после импорта.
 SELECT COUNT(*) AS movies_total FROM imdb_movies;
