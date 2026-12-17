@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Служебные файлы SQLite
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Редакторы / ОС
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+
+# Логи
+logs/
+*.log

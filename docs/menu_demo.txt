@@ -1,0 +1,226 @@
+22:00:51 | INFO     | database | Подключение к базе открыто: base.db
+22:00:51 | INFO     | database | Прочитано записей из sqlite_master: 1
+22:00:51 | INFO     | database | Соединение с базой закрыто
+
+=============== МЕНЕДЖЕР БАЗЫ ФИЛЬМОВ ===============
+ 1. Поиск фильмов по жанру
+ 2. Удалить фильмы старше года
+ 3. Добавить новый фильм
+ 4. Показать количество фильмов в базе
+ 5. Топ-5 фильмов по рейтингу
+-----------------------------------------------------
+ 6. ДЗ: поиск фильма по слову в названии
+ 7. ДЗ: топ-10 фильмов после 2015 года по рейтингу
+ 8. ДЗ: сравнить работу = и LIKE
+ 9. ДЗ: удалить фильмы старше 2005 года + VACUUM
+-----------------------------------------------------
+ 0. Выход
+=====================================================
+Выберите действие: 22:00:51 | INFO     | database | Подключение к базе открыто: base.db
+22:00:51 | INFO     | database | Транзакция зафиксирована (commit)
+22:00:51 | INFO     | database | Соединение с базой закрыто
+  В базе 250 фильмов.
+
+=============== МЕНЕДЖЕР БАЗЫ ФИЛЬМОВ ===============
+ 1. Поиск фильмов по жанру
+ 2. Удалить фильмы старше года
+ 3. Добавить новый фильм
+ 4. Показать количество фильмов в базе
+ 5. Топ-5 фильмов по рейтингу
+-----------------------------------------------------
+ 6. ДЗ: поиск фильма по слову в названии
+ 7. ДЗ: топ-10 фильмов после 2015 года по рейтингу
+ 8. ДЗ: сравнить работу = и LIKE
+ 9. ДЗ: удалить фильмы старше 2005 года + VACUUM
+-----------------------------------------------------
+ 0. Выход
+=====================================================
+Выберите действие:   Слово в названии (например Godfather): 22:00:51 | INFO     | database | Подключение к базе открыто: base.db
+22:00:51 | INFO     | database | Прочитано записей из imdb_movies: 2
+22:00:51 | INFO     | database | Транзакция зафиксирована (commit)
+22:00:51 | INFO     | database | Соединение с базой закрыто
+  Найдено по слову «Godfather»: 2
+   1. name=The Godfather | year=1972 | rating=9.2
+   2. name=The Godfather: Part II | year=1974 | rating=9.0
+  Всего строк: 2
+
+=============== МЕНЕДЖЕР БАЗЫ ФИЛЬМОВ ===============
+ 1. Поиск фильмов по жанру
+ 2. Удалить фильмы старше года
+ 3. Добавить новый фильм
+ 4. Показать количество фильмов в базе
+ 5. Топ-5 фильмов по рейтингу
+-----------------------------------------------------
+ 6. ДЗ: поиск фильма по слову в названии
+ 7. ДЗ: топ-10 фильмов после 2015 года по рейтингу
+ 8. ДЗ: сравнить работу = и LIKE
+ 9. ДЗ: удалить фильмы старше 2005 года + VACUUM
+-----------------------------------------------------
+ 0. Выход
+=====================================================
+Выберите действие: 22:00:51 | INFO     | database | Подключение к базе открыто: base.db
+22:00:51 | INFO     | database | Прочитано записей из imdb_movies: 10
+22:00:51 | INFO     | database | Транзакция зафиксирована (commit)
+22:00:51 | INFO     | database | Соединение с базой закрыто
+  Топ-10 фильмов после 2015 года:
+   1. name=Spider-Man: Into the Spider-Verse | year=2018 | rating=8.7 | votes=43084
+   2. name=Avengers: Infinity War | year=2018 | rating=8.5 | votes=547495
+   3. name=Dangal | year=2016 | rating=8.5 | votes=111750
+   4. name=Coco | year=2017 | rating=8.4 | votes=244493
+   5. name=Kimi no na wa. | year=2016 | rating=8.4 | votes=117390
+   6. name=Bohemian Rhapsody | year=2018 | rating=8.3 | votes=160843
+   7. name=Roma | year=2018 | rating=8.3 | votes=27550
+   8. name=Three Billboards Outside Ebbing, Missouri | year=2017 | rating=8.2 | votes=304426
+   9. name=Logan | year=2017 | rating=8.1 | votes=525287
+  10. name=Hacksaw Ridge | year=2016 | rating=8.1 | votes=346132
+  Всего строк: 10
+
+=============== МЕНЕДЖЕР БАЗЫ ФИЛЬМОВ ===============
+ 1. Поиск фильмов по жанру
+ 2. Удалить фильмы старше года
+ 3. Добавить новый фильм
+ 4. Показать количество фильмов в базе
+ 5. Топ-5 фильмов по рейтингу
+-----------------------------------------------------
+ 6. ДЗ: поиск фильма по слову в названии
+ 7. ДЗ: топ-10 фильмов после 2015 года по рейтингу
+ 8. ДЗ: сравнить работу = и LIKE
+ 9. ДЗ: удалить фильмы старше 2005 года + VACUUM
+-----------------------------------------------------
+ 0. Выход
+=====================================================
+Выберите действие:   Слово для сравнения (например Matrix): 22:00:51 | INFO     | database | Подключение к базе открыто: base.db
+22:00:51 | INFO     | database | Прочитано записей из imdb_movies: 1
+22:00:51 | INFO     | database | Транзакция зафиксирована (commit)
+22:00:51 | INFO     | database | Соединение с базой закрыто
+
+  Слово: «Matrix»
+  name = 'Matrix'                -> 0 строк (полное совпадение)
+  name LIKE 'Matrix'             -> 0 строк (шаблон без %)
+  name LIKE '%Matrix%'           -> 1 строк (подстрока)
+  name = '%Matrix%'              -> 0 строк ('=' не понимает %)
+  Примеры найденных названий:
+   1. name=The Matrix | year=1999
+  Всего строк: 1
+
+=============== МЕНЕДЖЕР БАЗЫ ФИЛЬМОВ ===============
+ 1. Поиск фильмов по жанру
+ 2. Удалить фильмы старше года
+ 3. Добавить новый фильм
+ 4. Показать количество фильмов в базе
+ 5. Топ-5 фильмов по рейтингу
+-----------------------------------------------------
+ 6. ДЗ: поиск фильма по слову в названии
+ 7. ДЗ: топ-10 фильмов после 2015 года по рейтингу
+ 8. ДЗ: сравнить работу = и LIKE
+ 9. ДЗ: удалить фильмы старше 2005 года + VACUUM
+-----------------------------------------------------
+ 0. Выход
+=====================================================
+Выберите действие:   Жанр (например Thriller): 22:00:51 | INFO     | database | Подключение к базе открыто: base.db
+22:00:51 | INFO     | database | Прочитано записей из imdb_movies: 61
+22:00:51 | INFO     | database | Транзакция зафиксирована (commit)
+22:00:51 | INFO     | database | Соединение с базой закрыто
+   1. name=The Dark Knight | year=2008 | genre=Drama | Action | Thriller | Crime | rating=9.0
+   2. name=Inception | year=2010 | genre=Adventure | Action | Thriller | rating=8.8
+   3. name=Léon | year=1994 | genre=Drama | Thriller | Crime | rating=8.6
+   4. name=The Usual Suspects | year=1995 | genre=Thriller | Mystery | Crime | rating=8.6
+   5. name=The Silence of the Lambs | year=1991 | genre=Drama | Thriller | Crime | rating=8.6
+   6. name=Se7en | year=1995 | genre=Drama | Thriller | Mystery | Crime | rating=8.6
+   7. name=Memento | year=2000 | genre=Thriller | Mystery | rating=8.5
+   8. name=The Prestige | year=2006 | genre=Drama | Thriller | Mystery | rating=8.5
+   9. name=Rear Window | year=1954 | genre=Thriller | Mystery | rating=8.5
+  10. name=The Departed | year=2006 | genre=Drama | Thriller | Crime | rating=8.5
+  11. name=Psycho | year=1960 | genre=Thriller | Horror | Mystery | rating=8.5
+  12. name=Das Boot | year=1981 | genre=War | Drama | Adventure | Thriller | rating=8.4
+  13. name=Aliens | year=1986 | genre=Adventure | Action | Thriller | rating=8.4
+  14. name=Oldeuboi | year=2003 | genre=Thriller | Drama | Action | Mystery | rating=8.4
+  15. name=The Dark Knight Rises | year=2012 | genre=Action | Thriller | rating=8.4
+  16. name=Witness for the Prosecution | year=1957 | genre=Drama | Thriller | Mystery | Crime | rating=8.4
+  17. name=Das Leben der Anderen | year=2006 | genre=Drama | Thriller | rating=8.4
+  18. name=Drishyam | year=2015 | genre=Drama | Thriller | Crime | rating=8.3
+  19. name=Eskiya | year=1996 | genre=Drama | Thriller | Crime | rating=8.3
+  20. name=Yôjinbô | year=1961 | genre=Drama | Action | Thriller | rating=8.3
+  21. name=Batman Begins | year=2005 | genre=Adventure | Action | Thriller | rating=8.3
+  22. name=L.A. Confidential | year=1997 | genre=Drama | Thriller | Mystery | Crime | rating=8.3
+  23. name=Double Indemnity | year=1944 | genre=Drama | Thriller | Mystery | Crime | rating=8.3
+  24. name=M - Eine Stadt sucht einen Mörder | year=1931 | genre=Thriller | Mystery | Crime | rating=8.3
+  25. name=Reservoir Dogs | year=1992 | genre=Drama | Thriller | Crime | rating=8.3
+  26. name=North by Northwest | year=1959 | genre=Thriller | Adventure | Mystery | rating=8.3
+  27. name=Vertigo | year=1958 | genre=Thriller | Romance | Mystery | rating=8.3
+  28. name=Gangs of Wasseypur | year=2012 | genre=Comedy | Thriller | Drama | Action | Crime | rating=8.2
+  29. name=Dial M for Murder | year=1954 | genre=Thriller | Crime | rating=8.2
+  30. name=Blade Runner | year=1982 | genre=Thriller | rating=8.2
+  31. name=V for Vendetta | year=2005 | genre=Drama | Action | Thriller | rating=8.2
+  32. name=Room | year=2015 | genre=Drama | Thriller | rating=8.2
+  33. name=On the Waterfront | year=1954 | genre=Drama | Thriller | Crime | rating=8.2
+  34. name=El secreto de sus ojos | year=2009 | genre=Thriller | Drama | Romance | Mystery | rating=8.2
+  35. name=The Third Man | year=1949 | genre=Thriller | Mystery | rating=8.2
+  36. name=Chinatown | year=1974 | genre=Drama | Thriller | Mystery | rating=8.2
+  37. name=The Great Escape | year=1963 | genre=Thriller | Adventure | Drama | War | History | rating=8.2
+  38. name=Heat | year=1995 | genre=Drama | Thriller | Crime | rating=8.2
+  39. name=Die Hard | year=1988 | genre=Action | Thriller | rating=8.2
+  40. name=Tsubaki Sanjûrô | year=1962 | genre=Drama | Action | Thriller | Crime | rating=8.1
+  41. name=Ah-ga-ssi | year=2016 | genre=Drama | Romance | Thriller | rating=8.1
+  42. name=Les diaboliques | year=1955 | genre=Thriller | Mystery | Drama | Horror | Crime | rating=8.1
+  43. name=Donnie Darko | year=2001 | genre=Drama | Thriller | rating=8.1
+  44. name=Amores perros | year=2000 | genre=Drama | Thriller | rating=8.1
+  45. name=Logan | year=2017 | genre=Drama | Action | Thriller | rating=8.1
+  46. name=Prisoners | year=2013 | genre=Drama | Thriller | Mystery | Crime | rating=8.1
+  47. name=Mad Max: Fury Road | year=2015 | genre=Adventure | Action | Thriller | rating=8.1
+  48. name=Le salaire de la peur | year=1953 | genre=Drama | Adventure | Thriller | rating=8.1
+  49. name=Salinui chueok | year=2003 | genre=Thriller | Mystery | Drama | Action | Crime | rating=8.1
+  50. name=Persona | year=1966 | genre=Drama | Thriller | rating=8.1
+  51. name=Jurassic Park | year=1993 | genre=Adventure | Thriller | rating=8.1
+  52. name=Relatos salvajes | year=2014 | genre=Drama | Comedy | Thriller | rating=8.1
+  53. name=Gone Girl | year=2014 | genre=Drama | Thriller | Mystery | Crime | rating=8.1
+  54. name=Rebecca | year=1940 | genre=Thriller | Drama | Romance | Mystery | rating=8.1
+  55. name=Kill Bill: Vol. 1 | year=2003 | genre=Action | Thriller | Crime | rating=8.1
+  56. name=Shutter Island | year=2010 | genre=Thriller | Mystery | rating=8.1
+  57. name=Fargo | year=1996 | genre=Drama | Thriller | Crime | rating=8.1
+  58. name=The Sixth Sense | year=1999 | genre=Drama | Thriller | Mystery | rating=8.1
+  59. name=No Country for Old Men | year=2007 | genre=Drama | Thriller | Crime | rating=8.1
+  60. name=Blade Runner 2049 | year=2017 | genre=Drama | Thriller | Mystery | rating=8.0
+  61. name=Jaws | year=1975 | genre=Drama | Adventure | Thriller | rating=8.0
+  Всего строк: 61
+
+=============== МЕНЕДЖЕР БАЗЫ ФИЛЬМОВ ===============
+ 1. Поиск фильмов по жанру
+ 2. Удалить фильмы старше года
+ 3. Добавить новый фильм
+ 4. Показать количество фильмов в базе
+ 5. Топ-5 фильмов по рейтингу
+-----------------------------------------------------
+ 6. ДЗ: поиск фильма по слову в названии
+ 7. ДЗ: топ-10 фильмов после 2015 года по рейтингу
+ 8. ДЗ: сравнить работу = и LIKE
+ 9. ДЗ: удалить фильмы старше 2005 года + VACUUM
+-----------------------------------------------------
+ 0. Выход
+=====================================================
+Выберите действие: 22:00:51 | INFO     | database | Подключение к базе открыто: base.db
+22:00:51 | INFO     | database | Прочитано записей из imdb_movies: 5
+22:00:51 | INFO     | database | Транзакция зафиксирована (commit)
+22:00:51 | INFO     | database | Соединение с базой закрыто
+   1. name=The Shawshank Redemption | year=1994 | rating=9.3 | votes=2030817
+   2. name=The Godfather | year=1972 | rating=9.2 | votes=1392322
+   3. name=The Dark Knight | year=2008 | rating=9.0 | votes=1998623
+   4. name=The Godfather: Part II | year=1974 | rating=9.0 | votes=964841
+   5. name=Pulp Fiction | year=1994 | rating=8.9 | votes=1585797
+  Всего строк: 5
+
+=============== МЕНЕДЖЕР БАЗЫ ФИЛЬМОВ ===============
+ 1. Поиск фильмов по жанру
+ 2. Удалить фильмы старше года
+ 3. Добавить новый фильм
+ 4. Показать количество фильмов в базе
+ 5. Топ-5 фильмов по рейтингу
+-----------------------------------------------------
+ 6. ДЗ: поиск фильма по слову в названии
+ 7. ДЗ: топ-10 фильмов после 2015 года по рейтингу
+ 8. ДЗ: сравнить работу = и LIKE
+ 9. ДЗ: удалить фильмы старше 2005 года + VACUUM
+-----------------------------------------------------
+ 0. Выход
+=====================================================
+Выберите действие: Выход. До встречи!
